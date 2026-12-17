@@ -10,7 +10,7 @@ CraftingRebind adds extra recipe book shortcuts that aren't in vanilla Minecraft
 |Focus Search Bar|Moves your focus to the search bar.|/|
 
 ## Requirements
-- **Minecraft:** 26.4
+- **Minecraft:** 26.4.x
 - **Fabric:** 0.20.1 + **Fabric API**
 - **Java:** 25
 
